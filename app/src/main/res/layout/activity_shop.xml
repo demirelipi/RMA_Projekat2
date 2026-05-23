@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_bg"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvShopTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FIGHTGEAR PONUDA"
+        android:textColor="@color/gold"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"/>
+
+    <SearchView
+        android:id="@+id/searchView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvShopTitle"
+        android:queryHint="Pretraži opremu..."
+        android:iconifiedByDefault="false"
+        android:background="@android:color/white"
+        android:layout_marginTop="10dp"/>
+
+    <ListView
+        android:id="@+id/lvProducts"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/searchView"
+        android:layout_above="@+id/layoutButtons"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:id="@+id/layoutButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical">
+
+        <Button android:id="@+id/btnDodajNovo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DODAJ OGLAS" android:textColor="@color/black_bg" android:background="@drawable/custom_button"/>
+        <Button android:id="@+id/btnFavoriti" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="MOJI FAVORITI" android:textColor="@color/white" android:background="@android:color/transparent"/>
+        <Button android:id="@+id/btnProfil" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="MOJ PROFIL" android:textColor="@color/white" android:background="@android:color/transparent"/>
+        <Button android:id="@+id/btnOdjava" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ODJAVA" android:textColor="#FF0000" android:background="@android:color/transparent"/>
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black_bg"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etNaziv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Naziv opreme"
+        android:textColor="@color/white"
+        android:textColorHint="#555555"
+        android:backgroundTint="@color/gold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etCijena"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cijena"
+        android:inputType="number"
+        android:textColor="@color/white"
+        android:textColorHint="#555555"
+        android:backgroundTint="@color/gold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etOpis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Opis"
+        android:textColor="@color/white"
+        android:textColorHint="#555555"
+        android:backgroundTint="@color/gold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etSlikaUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Link slike (URL)"
+        android:textColor="@color/white"
+        android:textColorHint="#555555"
+        android:backgroundTint="@color/gold"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnDodaj"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OBJAVI OGLAS"
+        android:textColor="@color/black_bg"
+        android:background="@drawable/custom_button"/>
+</LinearLayout>

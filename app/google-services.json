@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766312822484",
+    "project_id": "fightgearshop-46164",
+    "storage_bucket": "fightgearshop-46164.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766312822484:android:26a0fd6d49f0bf0d49ed41",
+        "android_client_info": {
+          "package_name": "com.example.fightgearshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB335IRPlC1GgJ8mvhN9YbZGBWK7mNEyAo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

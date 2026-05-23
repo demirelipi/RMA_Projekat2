@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_bg"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvReg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="REGISTRACIJA"
+        android:textColor="@color/gold"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"/>
+
+    <EditText
+        android:id="@+id/etRegEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvReg"
+        android:layout_marginTop="40dp"
+        android:hint="Email"
+        android:textColorHint="#555555"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/gold"/>
+
+    <EditText
+        android:id="@+id/etRegPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etRegEmail"
+        android:layout_marginTop="20dp"
+        android:hint="Lozinka"
+        android:textColorHint="#555555"
+        android:textColor="@color/white"
+        android:inputType="textPassword"
+        android:backgroundTint="@color/gold"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etRegPassword"
+        android:layout_marginTop="40dp"
+        android:text="REGISTRUJ SE"
+        android:textColor="@color/black_bg"
+        android:background="@drawable/custom_button"/>
+
+</RelativeLayout>
